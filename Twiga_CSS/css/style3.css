@@ -1,0 +1,39 @@
+body{
+    background-image: url(../images/background.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#para1{
+    color: beige;
+    background-color: blue;
+    height: 100px;
+}
+#para2{
+    color: brown;
+    background-color: black;
+    height: 100px;
+}
+#para3{
+    color: crimson;
+    background-color: darkkhaki;
+    height: 100px;
+}
+.para4{
+    color: chartreuse;
+    background-color: rgb(112, 5, 5);
+    height: 100px;
+}
+#div1{
+    color: blue;
+    background-color: black;
+    height: 100;
+    text-align: center;
+    justify-content: center;
+    text-decoration: line-through;
+}
+#div2{
+    color: cyan;
+    background-color: brown;
+    text-align: right;
+    text-decoration: underline;
+}

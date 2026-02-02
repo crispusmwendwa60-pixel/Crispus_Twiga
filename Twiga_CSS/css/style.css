@@ -1,0 +1,57 @@
+body{
+    background-color: dodgerblue;
+}
+p{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: line-through;
+    text-indent: 20px;
+    line-height: 20px;
+}
+h1{
+    text-shadow: 2px 2px white;
+    letter-spacing: 20px;
+    word-spacing: 20px;
+    text-align: center;
+}
+/* Box model */
+div{
+    color: rgb(18, 16, 163);
+    background-color: crimson;
+    overflow: scroll;
+
+
+    width: 800px;
+    height: 200px;
+    /* padding - space between content and the border,, increases the inner space*/
+    padding-top: 50px;
+    padding-right: 60px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+
+    /* border- line around the padding and the content, makes the box visible */
+    border-left: 10px solid rgb(26, 15, 1);
+    border-right: 10px dotted rgb(26, 15, 1);
+    border-top: 10px groove rgb(26, 15, 1);
+    border-bottom: 10px double rgb(26, 15, 1);
+
+    /* marging- space outside the border, creates distance between element */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+/* end of the box model */
+a{
+    color: black;
+    background-color: antiquewhite;
+
+    padding: 20px;
+    margin: 20px;
+    text-decoration: none;
+    text-align: center;
+}
+
+a:hover{
+    background-color: chartreuse;
+}
